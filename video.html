@@ -13,6 +13,8 @@
 .chbtn{border:1px solid var(--acc-line);background:var(--acc-soft);color:var(--fg);
   padding:8px 12px;border-radius:10px;font-size:14px}
 .chbtn b{color:var(--acc);font-family:'Inter',sans-serif;margin-inline-end:6px}
+.vbtn{border:1px solid var(--acc-line);background:transparent;color:var(--fg);padding:8px 12px;border-radius:10px;font-size:14px}
+.vbtn.on{background:var(--acc-soft);border-color:var(--acc)}
 .vtitle{font-size:20px;font-weight:700;margin:6px 0 2px}
 .vmeta{color:var(--fg-2);font-size:14px;margin-bottom:10px}
 .back{display:inline-block;margin:6px 0 14px;color:var(--acc);text-decoration:none}
@@ -26,16 +28,19 @@
   <video id="v" class="vplayer" controls playsinline preload="metadata">
     <source src="video/unit1.mp4" type="video/mp4">
   </video>
+  <div class="chlist" id="vl"></div>
   <div class="chlist" id="ch"></div>
   <p class="vmeta">باقي المحاور بتتنزّل واحد ورا التاني.</p>
 </div>
 <script src="data/videos.js"></script>
 <script>
-const v=document.getElementById('v'), ch=document.getElementById('ch');
-const item=(window.GEO.videos||[])[0];
-if(item){ document.getElementById('vt').textContent=item.ar;
+const v=document.getElementById('v'), ch=document.getElementById('ch'), vl=document.getElementById('vl');
+const list=window.GEO.videos||[];
+function play(item){
+  document.getElementById('vt').textContent=item.ar;
   document.getElementById('vm').textContent=item.len+' · شرح صوتي كامل للمحور';
   v.querySelector('source').src=item.src; v.load();
+  ch.innerHTML='';
   item.chapters.forEach(c=>{
     const b=document.createElement('button'); b.className='chbtn';
     const m=Math.floor(c.t/60), s=String(Math.floor(c.t%60)).padStart(2,'0');
@@ -43,7 +48,15 @@ if(item){ document.getElementById('vt').textContent=item.ar;
     b.onclick=()=>{ v.currentTime=c.t; v.play(); window.scrollTo({top:0,behavior:'smooth'}); };
     ch.appendChild(b);
   });
+  [...vl.children].forEach(x=>x.classList.toggle('on', x.dataset.id==String(item.id)));
 }
+list.forEach(item=>{
+  const b=document.createElement('button'); b.className='vbtn'; b.dataset.id=item.id;
+  b.textContent='المحور '+({1:'الأول',2:'التاني',3:'التالت',4:'الرابع',5:'الخامس',6:'السادس',7:'السابع',8:'التامن'}[item.unit]||item.unit);
+  b.onclick=()=>play(item);
+  vl.appendChild(b);
+});
+if(list[0]) play(list[0]);
 </script>
 </body>
 </html>
