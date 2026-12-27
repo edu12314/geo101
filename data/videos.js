@@ -4,7 +4,7 @@ window.GEO.videos = [
   id:1, unit:1,
   ar:'المحور الأول: الجيولوجيا وأصل الأرض',
   src:'video/unit1.mp4',
-  len:'٣:٢٦',
+  len:'٣:٢٤',
   chapters:[
    {t:0,label:'المقدمة'},
    {t:9.44,label:'الجيولوجيا كعلم'},
