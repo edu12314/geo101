@@ -1,0 +1,18 @@
+{
+  "name": "Geology 101 — المادة كلها",
+  "short_name": "جيولوجيا",
+  "description": "ثمانية محاور في الجيولوجيا العامة، بنك أسئلة اختيار من متعدد، معجم مصطلحات، وأسئلة متوقعة للفاينل.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c0e13",
+  "theme_color": "#0c0e13",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
