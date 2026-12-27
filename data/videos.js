@@ -117,5 +117,27 @@ window.GEO.videos = [
    {t:300.8,label:'بيئات الترسيب'},
    {t:330.44,label:'الخلاصة'}
   ]
+ },
+ {
+  id:6, unit:6,
+  ar:'المحور السادس: الصخور المتحولة',
+  src:'video/unit6.mp4',
+  len:'٣:٥٦',
+  chapters:[
+   {t:0.0,label:'المقدمة'},
+   {t:12.96,label:'التحوّل'},
+   {t:29.6,label:'أسباب التحوّل'},
+   {t:36.76,label:'النوعين'},
+   {t:60.84,label:'العوامل ١'},
+   {t:77.16,label:'الحرارة'},
+   {t:95.96,label:'الضغط'},
+   {t:112.04,label:'السوايل والوقت'},
+   {t:128.68,label:'Foliated و Non-foliated'},
+   {t:152.56,label:'Slate و Phyllite'},
+   {t:172.12,label:'Schist و Gneiss'},
+   {t:194.16,label:'Marble و Quartzite'},
+   {t:214.2,label:'الترتيب'},
+   {t:225.92,label:'الخلاصة'}
+  ]
  }
 ];
