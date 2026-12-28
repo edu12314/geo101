@@ -52,7 +52,7 @@ function play(item){
 }
 list.forEach(item=>{
   const b=document.createElement('button'); b.className='vbtn'; b.dataset.id=item.id;
-  b.textContent='المحور '+({1:'الأول',2:'التاني',3:'التالت',4:'الرابع',5:'الخامس',6:'السادس',7:'السابع',8:'التامن'}[item.unit]||item.unit);
+  b.textContent='المحور '+({0:'المقدمة',1:'الأول',2:'التاني',3:'التالت',4:'الرابع',5:'الخامس',6:'السادس',7:'السابع',8:'التامن'}[item.unit]||item.unit);
   b.onclick=()=>play(item);
   vl.appendChild(b);
 });
