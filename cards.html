@@ -40,7 +40,6 @@ body{margin:0;background:#0c0e13;color:#e9ecea;font-family:system-ui,-apple-syst
 <body>
 <div class="wrap">
   <div class="top"><a href="index.html">← رجوع</a><div class="ttl" id="ttl">شرح الجيولوجيا</div></div>
-  <div class="nav" id="nav"></div>
   <div class="player paused" id="player">
     <div class="stage" id="stage"><div class="empty">جاري التحميل…</div></div>
     <div class="bigplay"><span>▶</span></div>
@@ -56,9 +55,8 @@ body{margin:0;background:#0c0e13;color:#e9ecea;font-family:system-ui,-apple-syst
 </div>
 <audio id="au" preload="metadata"></audio>
 <script>
-const CH=new URLSearchParams(location.search).get('ch')||'1', NCH=11;
-const nav=document.getElementById('nav');
-for(let i=1;i<=NCH;i++){const a=document.createElement('a');a.href='?ch='+i;a.textContent='محاضرة '+i;if(String(i)===CH)a.className='on';nav.appendChild(a);}
+const Q=new URLSearchParams(location.search);
+const CH=Q.get('ch')||'all';
 const au=document.getElementById('au'),stage=document.getElementById('stage'),player=document.getElementById('player'),
  pp=document.getElementById('pp'),tnow=document.getElementById('tnow'),tdur=document.getElementById('tdur'),
  fill=document.getElementById('fill'),thumb=document.getElementById('thumb'),bar=document.getElementById('bar'),
@@ -83,10 +81,10 @@ function seekAt(e){const r=bar.getBoundingClientRect();const x=((e.touches?e.tou
 bar.addEventListener('pointerdown',e=>{drag=true;seekAt(e);bar.setPointerCapture(e.pointerId);});
 bar.addEventListener('pointermove',e=>{if(drag)seekAt(e);});
 bar.addEventListener('pointerup',e=>{drag=false;});
-fetch('data/ch'+CH+'.json?v=4').then(r=>r.json()).then(d=>{
+fetch('data/'+(CH==='all'?'all':'ch'+CH)+'.json?v=5').then(r=>r.json()).then(d=>{
   cards=d.cards||[];au.src=d.audio;
-  const t=d.title?('محاضرة '+CH+' — '+d.title):('محاضرة '+CH);
-  document.getElementById('ttl').textContent=t;document.getElementById('cht').textContent='محاضرة '+CH;document.title=t;
+  const t=(CH==='all')?'شرح الجيولوجيا كامل':('محاضرة '+CH);
+  document.getElementById('ttl').textContent=t;document.getElementById('cht').textContent=t;document.title=t;
   cards.forEach(c=>{const im=new Image();im.src=c.img;});
   stage.innerHTML='';last=-1;render();
 }).catch(()=>{stage.innerHTML='<div class="empty">مش لاقي الملف</div>';});
@@ -99,7 +97,8 @@ function render(){
   let im=stage.querySelector('img');
   if(!im){im=document.createElement('img');stage.innerHTML='';stage.appendChild(im);}
   im.src=c.img;im.style.animation='none';void im.offsetWidth;im.style.animation='';
-  cnt.textContent=(i+1)+' / '+cards.length;
+  const lec=c.lec?('محاضرة '+c.lec+' · '):'';
+  cnt.textContent=lec+(i+1)+' / '+cards.length;
 }
 </script>
 </body>
