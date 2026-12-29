@@ -1,330 +1,386 @@
 {
 "chapter": 1,
-"title": "المقدمة وأصل الأرض",
-"audio": "audio/ch1.mp3?v=2",
-"total": 859.44,
+"title": "مقدمة الجيولوجيا ونشأة الأرض",
+"audio": "audio/ch1.mp3?v=4",
+"total": 1604.48,
 "cards": [
 {
 "i": 0,
 "t": 0.0,
-"d": 7.44,
+"d": 7.36,
 "k": "title",
-"img": "cards/ch1/v2/000.png"
+"img": "cards/ch1/v4/000.png"
 },
 {
 "i": 1,
-"t": 7.84,
-"d": 64.76,
+"t": 7.76,
+"d": 62.24,
 "k": "grid",
-"img": "cards/ch1/v2/001.png"
+"img": "cards/ch1/v4/001.png"
 },
 {
 "i": 2,
-"t": 73.0,
-"d": 15.24,
+"t": 70.4,
+"d": 40.28,
 "k": "grid",
-"img": "cards/ch1/v2/002.png"
+"img": "cards/ch1/v4/002.png"
 },
 {
 "i": 3,
-"t": 88.64,
-"d": 21.52,
+"t": 111.08,
+"d": 47.04,
 "k": "grid",
-"img": "cards/ch1/v2/003.png"
+"img": "cards/ch1/v4/003.png"
 },
 {
 "i": 4,
-"t": 110.56,
-"d": 8.32,
+"t": 158.52,
+"d": 24.12,
 "k": "grid",
-"img": "cards/ch1/v2/004.png"
+"img": "cards/ch1/v4/004.png"
 },
 {
 "i": 5,
-"t": 119.28,
-"d": 22.36,
+"t": 183.04,
+"d": 54.16,
 "k": "grid",
-"img": "cards/ch1/v2/005.png"
+"img": "cards/ch1/v4/005.png"
 },
 {
 "i": 6,
-"t": 142.04,
-"d": 3.64,
+"t": 237.6,
+"d": 52.12,
 "k": "grid",
-"img": "cards/ch1/v2/006.png"
+"img": "cards/ch1/v4/006.png"
 },
 {
 "i": 7,
-"t": 146.08,
-"d": 44.2,
+"t": 290.12,
+"d": 17.64,
 "k": "grid",
-"img": "cards/ch1/v2/007.png"
+"img": "cards/ch1/v4/007.png"
 },
 {
 "i": 8,
-"t": 190.68,
-"d": 41.48,
+"t": 308.16,
+"d": 42.96,
 "k": "grid",
-"img": "cards/ch1/v2/008.png"
+"img": "cards/ch1/v4/008.png"
 },
 {
 "i": 9,
-"t": 232.56,
-"d": 28.88,
+"t": 351.52,
+"d": 29.92,
 "k": "grid",
-"img": "cards/ch1/v2/009.png"
+"img": "cards/ch1/v4/009.png"
 },
 {
 "i": 10,
-"t": 261.84,
-"d": 40.08,
+"t": 381.84,
+"d": 64.4,
 "k": "grid",
-"img": "cards/ch1/v2/010.png"
+"img": "cards/ch1/v4/010.png"
 },
 {
 "i": 11,
-"t": 302.32,
-"d": 10.2,
+"t": 446.64,
+"d": 44.28,
 "k": "grid",
-"img": "cards/ch1/v2/011.png"
+"img": "cards/ch1/v4/011.png"
 },
 {
 "i": 12,
-"t": 312.92,
-"d": 33.84,
+"t": 491.32,
+"d": 13.24,
 "k": "grid",
-"img": "cards/ch1/v2/012.png"
+"img": "cards/ch1/v4/012.png"
 },
 {
 "i": 13,
-"t": 347.16,
-"d": 32.08,
+"t": 504.96,
+"d": 44.56,
 "k": "grid",
-"img": "cards/ch1/v2/013.png"
+"img": "cards/ch1/v4/013.png"
 },
 {
 "i": 14,
-"t": 379.64,
-"d": 22.8,
+"t": 549.92,
+"d": 14.28,
 "k": "grid",
-"img": "cards/ch1/v2/014.png"
+"img": "cards/ch1/v4/014.png"
 },
 {
 "i": 15,
-"t": 402.84,
-"d": 42.68,
+"t": 564.6,
+"d": 48.92,
 "k": "grid",
-"img": "cards/ch1/v2/015.png"
+"img": "cards/ch1/v4/015.png"
 },
 {
 "i": 16,
-"t": 445.92,
-"d": 31.52,
+"t": 613.92,
+"d": 12.8,
 "k": "grid",
-"img": "cards/ch1/v2/016.png"
+"img": "cards/ch1/v4/016.png"
 },
 {
 "i": 17,
-"t": 477.84,
-"d": 49.56,
+"t": 627.12,
+"d": 62.64,
 "k": "grid",
-"img": "cards/ch1/v2/017.png"
+"img": "cards/ch1/v4/017.png"
 },
 {
 "i": 18,
-"t": 527.8,
-"d": 23.16,
+"t": 690.16,
+"d": 25.44,
 "k": "grid",
-"img": "cards/ch1/v2/018.png"
+"img": "cards/ch1/v4/018.png"
 },
 {
 "i": 19,
-"t": 551.36,
-"d": 23.24,
+"t": 716.0,
+"d": 17.32,
 "k": "mapfull",
-"img": "cards/ch1/v2/019.png"
+"img": "cards/ch1/v4/019.png"
 },
 {
 "i": 20,
-"t": 575.0,
-"d": 7.32,
-"k": "q",
-"img": "cards/ch1/v2/020.png"
+"t": 733.72,
+"d": 48.76,
+"k": "para",
+"img": "cards/ch1/v4/020.png"
 },
 {
 "i": 21,
-"t": 582.72,
-"d": 15.72,
-"k": "ans",
-"img": "cards/ch1/v2/021.png"
+"t": 782.88,
+"d": 52.4,
+"k": "para",
+"img": "cards/ch1/v4/021.png"
 },
 {
 "i": 22,
-"t": 598.84,
-"d": 7.76,
-"k": "q",
-"img": "cards/ch1/v2/022.png"
+"t": 835.68,
+"d": 51.32,
+"k": "para",
+"img": "cards/ch1/v4/022.png"
 },
 {
 "i": 23,
-"t": 607.0,
-"d": 14.84,
-"k": "ans",
-"img": "cards/ch1/v2/023.png"
+"t": 887.4,
+"d": 27.88,
+"k": "para",
+"img": "cards/ch1/v4/023.png"
 },
 {
 "i": 24,
-"t": 622.24,
-"d": 6.0,
-"k": "q",
-"img": "cards/ch1/v2/024.png"
+"t": 915.68,
+"d": 48.76,
+"k": "para",
+"img": "cards/ch1/v4/024.png"
 },
 {
 "i": 25,
-"t": 628.64,
-"d": 12.2,
-"k": "ans",
-"img": "cards/ch1/v2/025.png"
+"t": 964.84,
+"d": 42.28,
+"k": "para",
+"img": "cards/ch1/v4/025.png"
 },
 {
 "i": 26,
-"t": 641.24,
-"d": 8.16,
-"k": "q",
-"img": "cards/ch1/v2/026.png"
+"t": 1007.52,
+"d": 44.64,
+"k": "para",
+"img": "cards/ch1/v4/026.png"
 },
 {
 "i": 27,
-"t": 649.8,
-"d": 10.6,
-"k": "ans",
-"img": "cards/ch1/v2/027.png"
+"t": 1052.56,
+"d": 40.44,
+"k": "para",
+"img": "cards/ch1/v4/027.png"
 },
 {
 "i": 28,
-"t": 660.8,
-"d": 7.84,
+"t": 1093.4,
+"d": 8.0,
 "k": "q",
-"img": "cards/ch1/v2/028.png"
+"img": "cards/ch1/v4/028.png"
 },
 {
 "i": 29,
-"t": 669.04,
-"d": 10.64,
+"t": 1101.8,
+"d": 28.96,
 "k": "ans",
-"img": "cards/ch1/v2/029.png"
+"img": "cards/ch1/v4/029.png"
 },
 {
 "i": 30,
-"t": 680.08,
-"d": 7.8,
+"t": 1131.16,
+"d": 6.96,
 "k": "q",
-"img": "cards/ch1/v2/030.png"
+"img": "cards/ch1/v4/030.png"
 },
 {
 "i": 31,
-"t": 688.28,
-"d": 14.4,
+"t": 1138.52,
+"d": 35.04,
 "k": "ans",
-"img": "cards/ch1/v2/031.png"
+"img": "cards/ch1/v4/031.png"
 },
 {
 "i": 32,
-"t": 703.08,
-"d": 4.52,
+"t": 1173.96,
+"d": 6.88,
 "k": "q",
-"img": "cards/ch1/v2/032.png"
+"img": "cards/ch1/v4/032.png"
 },
 {
 "i": 33,
-"t": 708.0,
-"d": 11.8,
+"t": 1181.24,
+"d": 26.72,
 "k": "ans",
-"img": "cards/ch1/v2/033.png"
+"img": "cards/ch1/v4/033.png"
 },
 {
 "i": 34,
-"t": 720.2,
-"d": 5.96,
+"t": 1208.36,
+"d": 8.36,
 "k": "q",
-"img": "cards/ch1/v2/034.png"
+"img": "cards/ch1/v4/034.png"
 },
 {
 "i": 35,
-"t": 726.56,
-"d": 18.72,
+"t": 1217.12,
+"d": 27.6,
 "k": "ans",
-"img": "cards/ch1/v2/035.png"
+"img": "cards/ch1/v4/035.png"
 },
 {
 "i": 36,
-"t": 745.68,
-"d": 8.6,
+"t": 1245.12,
+"d": 7.84,
 "k": "q",
-"img": "cards/ch1/v2/036.png"
+"img": "cards/ch1/v4/036.png"
 },
 {
 "i": 37,
-"t": 754.68,
-"d": 11.64,
+"t": 1253.36,
+"d": 32.12,
 "k": "ans",
-"img": "cards/ch1/v2/037.png"
+"img": "cards/ch1/v4/037.png"
 },
 {
 "i": 38,
-"t": 766.72,
-"d": 5.52,
+"t": 1285.88,
+"d": 8.44,
 "k": "q",
-"img": "cards/ch1/v2/038.png"
+"img": "cards/ch1/v4/038.png"
 },
 {
 "i": 39,
-"t": 772.64,
-"d": 14.16,
+"t": 1294.72,
+"d": 31.6,
 "k": "ans",
-"img": "cards/ch1/v2/039.png"
+"img": "cards/ch1/v4/039.png"
 },
 {
 "i": 40,
-"t": 787.2,
-"d": 8.16,
+"t": 1326.72,
+"d": 5.16,
 "k": "q",
-"img": "cards/ch1/v2/040.png"
+"img": "cards/ch1/v4/040.png"
 },
 {
 "i": 41,
-"t": 795.76,
-"d": 13.76,
+"t": 1332.28,
+"d": 28.88,
 "k": "ans",
-"img": "cards/ch1/v2/041.png"
+"img": "cards/ch1/v4/041.png"
 },
 {
 "i": 42,
-"t": 809.92,
-"d": 7.8,
+"t": 1361.56,
+"d": 5.88,
 "k": "q",
-"img": "cards/ch1/v2/042.png"
+"img": "cards/ch1/v4/042.png"
 },
 {
 "i": 43,
-"t": 818.12,
-"d": 14.28,
+"t": 1367.84,
+"d": 35.72,
 "k": "ans",
-"img": "cards/ch1/v2/043.png"
+"img": "cards/ch1/v4/043.png"
 },
 {
 "i": 44,
-"t": 832.8,
-"d": 4.76,
+"t": 1403.96,
+"d": 9.0,
 "k": "q",
-"img": "cards/ch1/v2/044.png"
+"img": "cards/ch1/v4/044.png"
 },
 {
 "i": 45,
-"t": 837.96,
-"d": 21.48,
+"t": 1413.36,
+"d": 28.12,
 "k": "ans",
-"img": "cards/ch1/v2/045.png"
+"img": "cards/ch1/v4/045.png"
+},
+{
+"i": 46,
+"t": 1441.88,
+"d": 6.36,
+"k": "q",
+"img": "cards/ch1/v4/046.png"
+},
+{
+"i": 47,
+"t": 1448.64,
+"d": 32.84,
+"k": "ans",
+"img": "cards/ch1/v4/047.png"
+},
+{
+"i": 48,
+"t": 1481.88,
+"d": 9.64,
+"k": "q",
+"img": "cards/ch1/v4/048.png"
+},
+{
+"i": 49,
+"t": 1491.92,
+"d": 28.72,
+"k": "ans",
+"img": "cards/ch1/v4/049.png"
+},
+{
+"i": 50,
+"t": 1521.04,
+"d": 8.28,
+"k": "q",
+"img": "cards/ch1/v4/050.png"
+},
+{
+"i": 51,
+"t": 1529.72,
+"d": 34.88,
+"k": "ans",
+"img": "cards/ch1/v4/051.png"
+},
+{
+"i": 52,
+"t": 1565.0,
+"d": 3.8,
+"k": "q",
+"img": "cards/ch1/v4/052.png"
+},
+{
+"i": 53,
+"t": 1569.2,
+"d": 35.28,
+"k": "ans",
+"img": "cards/ch1/v4/053.png"
 }
 ]
 }
