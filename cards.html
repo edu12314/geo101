@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>شرح الجيولوجيا — كروت وصوت</title>
+<meta name="theme-color" content="#ecebe4">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#ecebe4;color:#121a16;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:12px 12px 40px}
+.top{display:flex;align-items:center;gap:10px;justify-content:space-between;margin:6px 0 10px}
+.top a{color:#167a4a;text-decoration:none;font-weight:700;font-size:15px}
+.ttl{font-weight:800;font-size:16px;text-align:left}
+.nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto;background:#fff;border:1px solid #dcdad3;border-radius:10px;padding:7px 11px;color:#121a16;text-decoration:none;font-size:13px}
+.nav a.on{background:#e4f3ea;border-color:#167a4a;color:#167a4a;font-weight:800}
+audio{width:100%;margin:0 0 12px;height:40px}
+.stage{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 26px rgba(0,0,0,.10);position:relative}
+.stage img{display:block;width:100%;height:auto;animation:in .35s ease both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.meta{display:flex;justify-content:space-between;color:#6b756e;font-size:13px;margin:8px 4px 0;direction:ltr}
+.empty{padding:40px;text-align:center;color:#6b756e}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="index.html">← رجوع</a><div class="ttl" id="ttl">شرح الجيولوجيا</div></div>
+  <div class="nav" id="nav"></div>
+  <audio id="au" controls preload="metadata"></audio>
+  <div class="stage" id="stage"><div class="empty">جاري التحميل…</div></div>
+  <div class="meta"><span id="pos">0:00</span><span id="cnt"></span></div>
+</div>
+<script>
+const CH=new URLSearchParams(location.search).get('ch')||'1';
+const NCH=11;
+const nav=document.getElementById('nav');
+for(let i=1;i<=NCH;i++){const a=document.createElement('a');a.href='?ch='+i;a.textContent='محاضرة '+i;if(String(i)===CH)a.className='on';nav.appendChild(a);}
+const au=document.getElementById('au'),stage=document.getElementById('stage'),cnt=document.getElementById('cnt'),pos=document.getElementById('pos');
+let cards=[],last=-1,imgs={};
+function mmss(s){s=Math.max(0,Math.floor(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');}
+fetch('data/ch'+CH+'.json').then(r=>r.json()).then(d=>{
+  cards=d.cards||[];
+  au.src=d.audio;
+  document.getElementById('ttl').textContent=d.title?('محاضرة '+CH+' — '+d.title):('محاضرة '+CH);
+  document.title=document.getElementById('ttl').textContent;
+  cards.forEach(c=>{const im=new Image();im.src=c.img;imgs[c.i]=im;});
+  stage.innerHTML='';
+  render();
+  au.addEventListener('timeupdate',render);
+  au.addEventListener('seeked',render);
+  au.addEventListener('loadedmetadata',()=>{pos.textContent='0:00 / '+mmss(au.duration||d.total);});
+  au.addEventListener('timeupdate',()=>{pos.textContent=mmss(au.currentTime)+' / '+mmss(au.duration||d.total);});
+}).catch(e=>{stage.innerHTML='<div class="empty">مش لاقي الملف</div>';});
+function render(){
+  const t=au.currentTime||0;
+  let i=cards.findIndex((c,j)=>t>=c.t&&(j===cards.length-1||t<cards[j+1].t));
+  if(i<0)i=0;
+  if(i===last)return;last=i;
+  const c=cards[i];
+  let im=stage.querySelector('img');
+  if(!im){im=document.createElement('img');stage.innerHTML='';stage.appendChild(im);}
+  im.src=c.img;
+  im.style.animation='none';void im.offsetWidth;im.style.animation='';
+  cnt.textContent=(i+1)+' / '+cards.length;
+}
+</script>
+</body>
+</html>
