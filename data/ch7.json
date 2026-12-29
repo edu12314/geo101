@@ -1,7 +1,7 @@
 {
 "chapter": 7,
 "title": "الصخور الرسوبية: أنواعها وتكوينها وتراكيبها",
-"audio": "audio/ch7.mp3?v=1",
+"audio": "ch7.mp3",
 "total": 1521.48,
 "cards": [
 {
@@ -9,420 +9,420 @@
 "t": 0.0,
 "d": 10.44,
 "k": "title",
-"img": "cards/ch7/v1/000.png"
+"img": "cards/ch7/v1/000.png?v=6"
 },
 {
 "i": 1,
 "t": 10.84,
 "d": 49.36,
 "k": "grid",
-"img": "cards/ch7/v1/001.png"
+"img": "cards/ch7/v1/001.png?v=6"
 },
 {
 "i": 2,
 "t": 60.6,
 "d": 18.08,
 "k": "grid",
-"img": "cards/ch7/v1/002.png"
+"img": "cards/ch7/v1/002.png?v=6"
 },
 {
 "i": 3,
 "t": 79.08,
 "d": 58.28,
 "k": "grid",
-"img": "cards/ch7/v1/003.png"
+"img": "cards/ch7/v1/003.png?v=6"
 },
 {
 "i": 4,
 "t": 137.76,
 "d": 51.8,
 "k": "grid",
-"img": "cards/ch7/v1/004.png"
+"img": "cards/ch7/v1/004.png?v=6"
 },
 {
 "i": 5,
 "t": 189.96,
 "d": 54.44,
 "k": "grid",
-"img": "cards/ch7/v1/005.png"
+"img": "cards/ch7/v1/005.png?v=6"
 },
 {
 "i": 6,
 "t": 244.8,
 "d": 83.32,
 "k": "grid",
-"img": "cards/ch7/v1/006.png"
+"img": "cards/ch7/v1/006.png?v=6"
 },
 {
 "i": 7,
 "t": 328.52,
 "d": 66.0,
 "k": "grid",
-"img": "cards/ch7/v1/007.png"
+"img": "cards/ch7/v1/007.png?v=6"
 },
 {
 "i": 8,
 "t": 394.92,
 "d": 35.96,
 "k": "grid",
-"img": "cards/ch7/v1/008.png"
+"img": "cards/ch7/v1/008.png?v=6"
 },
 {
 "i": 9,
 "t": 431.28,
 "d": 55.92,
 "k": "grid",
-"img": "cards/ch7/v1/009.png"
+"img": "cards/ch7/v1/009.png?v=6"
 },
 {
 "i": 10,
 "t": 487.6,
 "d": 45.12,
 "k": "grid",
-"img": "cards/ch7/v1/010.png"
+"img": "cards/ch7/v1/010.png?v=6"
 },
 {
 "i": 11,
 "t": 533.12,
 "d": 17.88,
 "k": "mapfull",
-"img": "cards/ch7/v1/011.png"
+"img": "cards/ch7/v1/011.png?v=6"
 },
 {
 "i": 12,
 "t": 551.4,
 "d": 50.12,
 "k": "para",
-"img": "cards/ch7/v1/012.png"
+"img": "cards/ch7/v1/012.png?v=6"
 },
 {
 "i": 13,
 "t": 601.92,
 "d": 49.88,
 "k": "para",
-"img": "cards/ch7/v1/013.png"
+"img": "cards/ch7/v1/013.png?v=6"
 },
 {
 "i": 14,
 "t": 652.2,
 "d": 48.0,
 "k": "para",
-"img": "cards/ch7/v1/014.png"
+"img": "cards/ch7/v1/014.png?v=6"
 },
 {
 "i": 15,
 "t": 700.6,
 "d": 25.12,
 "k": "para",
-"img": "cards/ch7/v1/015.png"
+"img": "cards/ch7/v1/015.png?v=6"
 },
 {
 "i": 16,
 "t": 726.12,
 "d": 41.6,
 "k": "para",
-"img": "cards/ch7/v1/016.png"
+"img": "cards/ch7/v1/016.png?v=6"
 },
 {
 "i": 17,
 "t": 768.12,
 "d": 39.6,
 "k": "para",
-"img": "cards/ch7/v1/017.png"
+"img": "cards/ch7/v1/017.png?v=6"
 },
 {
 "i": 18,
 "t": 808.12,
 "d": 38.92,
 "k": "para",
-"img": "cards/ch7/v1/018.png"
+"img": "cards/ch7/v1/018.png?v=6"
 },
 {
 "i": 19,
 "t": 847.44,
 "d": 21.64,
 "k": "para",
-"img": "cards/ch7/v1/019.png"
+"img": "cards/ch7/v1/019.png?v=6"
 },
 {
 "i": 20,
 "t": 869.48,
 "d": 5.36,
 "k": "q",
-"img": "cards/ch7/v1/020.png"
+"img": "cards/ch7/v1/020.png?v=6"
 },
 {
 "i": 21,
 "t": 875.24,
 "d": 30.88,
 "k": "ans",
-"img": "cards/ch7/v1/021.png"
+"img": "cards/ch7/v1/021.png?v=6"
 },
 {
 "i": 22,
 "t": 906.52,
 "d": 4.44,
 "k": "q",
-"img": "cards/ch7/v1/022.png"
+"img": "cards/ch7/v1/022.png?v=6"
 },
 {
 "i": 23,
 "t": 911.36,
 "d": 22.92,
 "k": "ans",
-"img": "cards/ch7/v1/023.png"
+"img": "cards/ch7/v1/023.png?v=6"
 },
 {
 "i": 24,
 "t": 934.68,
 "d": 5.32,
 "k": "q",
-"img": "cards/ch7/v1/024.png"
+"img": "cards/ch7/v1/024.png?v=6"
 },
 {
 "i": 25,
 "t": 940.4,
 "d": 27.68,
 "k": "ans",
-"img": "cards/ch7/v1/025.png"
+"img": "cards/ch7/v1/025.png?v=6"
 },
 {
 "i": 26,
 "t": 968.48,
 "d": 4.88,
 "k": "q",
-"img": "cards/ch7/v1/026.png"
+"img": "cards/ch7/v1/026.png?v=6"
 },
 {
 "i": 27,
 "t": 973.76,
 "d": 26.44,
 "k": "ans",
-"img": "cards/ch7/v1/027.png"
+"img": "cards/ch7/v1/027.png?v=6"
 },
 {
 "i": 28,
 "t": 1000.6,
 "d": 5.48,
 "k": "q",
-"img": "cards/ch7/v1/028.png"
+"img": "cards/ch7/v1/028.png?v=6"
 },
 {
 "i": 29,
 "t": 1006.48,
 "d": 21.0,
 "k": "ans",
-"img": "cards/ch7/v1/029.png"
+"img": "cards/ch7/v1/029.png?v=6"
 },
 {
 "i": 30,
 "t": 1027.88,
 "d": 4.16,
 "k": "q",
-"img": "cards/ch7/v1/030.png"
+"img": "cards/ch7/v1/030.png?v=6"
 },
 {
 "i": 31,
 "t": 1032.44,
 "d": 25.84,
 "k": "ans",
-"img": "cards/ch7/v1/031.png"
+"img": "cards/ch7/v1/031.png?v=6"
 },
 {
 "i": 32,
 "t": 1058.68,
 "d": 6.0,
 "k": "q",
-"img": "cards/ch7/v1/032.png"
+"img": "cards/ch7/v1/032.png?v=6"
 },
 {
 "i": 33,
 "t": 1065.08,
 "d": 23.68,
 "k": "ans",
-"img": "cards/ch7/v1/033.png"
+"img": "cards/ch7/v1/033.png?v=6"
 },
 {
 "i": 34,
 "t": 1089.16,
 "d": 5.96,
 "k": "q",
-"img": "cards/ch7/v1/034.png"
+"img": "cards/ch7/v1/034.png?v=6"
 },
 {
 "i": 35,
 "t": 1095.52,
 "d": 23.64,
 "k": "ans",
-"img": "cards/ch7/v1/035.png"
+"img": "cards/ch7/v1/035.png?v=6"
 },
 {
 "i": 36,
 "t": 1119.56,
 "d": 4.2,
 "k": "q",
-"img": "cards/ch7/v1/036.png"
+"img": "cards/ch7/v1/036.png?v=6"
 },
 {
 "i": 37,
 "t": 1124.16,
 "d": 24.24,
 "k": "ans",
-"img": "cards/ch7/v1/037.png"
+"img": "cards/ch7/v1/037.png?v=6"
 },
 {
 "i": 38,
 "t": 1148.8,
 "d": 5.44,
 "k": "q",
-"img": "cards/ch7/v1/038.png"
+"img": "cards/ch7/v1/038.png?v=6"
 },
 {
 "i": 39,
 "t": 1154.64,
 "d": 26.8,
 "k": "ans",
-"img": "cards/ch7/v1/039.png"
+"img": "cards/ch7/v1/039.png?v=6"
 },
 {
 "i": 40,
 "t": 1181.84,
 "d": 3.48,
 "k": "q",
-"img": "cards/ch7/v1/040.png"
+"img": "cards/ch7/v1/040.png?v=6"
 },
 {
 "i": 41,
 "t": 1185.72,
 "d": 27.32,
 "k": "ans",
-"img": "cards/ch7/v1/041.png"
+"img": "cards/ch7/v1/041.png?v=6"
 },
 {
 "i": 42,
 "t": 1213.44,
 "d": 4.96,
 "k": "q",
-"img": "cards/ch7/v1/042.png"
+"img": "cards/ch7/v1/042.png?v=6"
 },
 {
 "i": 43,
 "t": 1218.8,
 "d": 30.28,
 "k": "ans",
-"img": "cards/ch7/v1/043.png"
+"img": "cards/ch7/v1/043.png?v=6"
 },
 {
 "i": 44,
 "t": 1249.48,
 "d": 4.16,
 "k": "q",
-"img": "cards/ch7/v1/044.png"
+"img": "cards/ch7/v1/044.png?v=6"
 },
 {
 "i": 45,
 "t": 1254.04,
 "d": 29.2,
 "k": "ans",
-"img": "cards/ch7/v1/045.png"
+"img": "cards/ch7/v1/045.png?v=6"
 },
 {
 "i": 46,
 "t": 1283.64,
 "d": 5.88,
 "k": "q",
-"img": "cards/ch7/v1/046.png"
+"img": "cards/ch7/v1/046.png?v=6"
 },
 {
 "i": 47,
 "t": 1289.92,
 "d": 25.6,
 "k": "ans",
-"img": "cards/ch7/v1/047.png"
+"img": "cards/ch7/v1/047.png?v=6"
 },
 {
 "i": 48,
 "t": 1315.92,
 "d": 6.04,
 "k": "q",
-"img": "cards/ch7/v1/048.png"
+"img": "cards/ch7/v1/048.png?v=6"
 },
 {
 "i": 49,
 "t": 1322.36,
 "d": 39.56,
 "k": "ans",
-"img": "cards/ch7/v1/049.png"
+"img": "cards/ch7/v1/049.png?v=6"
 },
 {
 "i": 50,
 "t": 1362.32,
 "d": 4.84,
 "k": "q",
-"img": "cards/ch7/v1/050.png"
+"img": "cards/ch7/v1/050.png?v=6"
 },
 {
 "i": 51,
 "t": 1367.56,
 "d": 24.24,
 "k": "ans",
-"img": "cards/ch7/v1/051.png"
+"img": "cards/ch7/v1/051.png?v=6"
 },
 {
 "i": 52,
 "t": 1392.2,
 "d": 4.0,
 "k": "q",
-"img": "cards/ch7/v1/052.png"
+"img": "cards/ch7/v1/052.png?v=6"
 },
 {
 "i": 53,
 "t": 1396.6,
 "d": 29.72,
 "k": "ans",
-"img": "cards/ch7/v1/053.png"
+"img": "cards/ch7/v1/053.png?v=6"
 },
 {
 "i": 54,
 "t": 1426.72,
 "d": 4.72,
 "k": "q",
-"img": "cards/ch7/v1/054.png"
+"img": "cards/ch7/v1/054.png?v=6"
 },
 {
 "i": 55,
 "t": 1431.84,
 "d": 21.28,
 "k": "ans",
-"img": "cards/ch7/v1/055.png"
+"img": "cards/ch7/v1/055.png?v=6"
 },
 {
 "i": 56,
 "t": 1453.52,
 "d": 6.64,
 "k": "q",
-"img": "cards/ch7/v1/056.png"
+"img": "cards/ch7/v1/056.png?v=6"
 },
 {
 "i": 57,
 "t": 1460.56,
 "d": 25.12,
 "k": "ans",
-"img": "cards/ch7/v1/057.png"
+"img": "cards/ch7/v1/057.png?v=6"
 },
 {
 "i": 58,
 "t": 1486.08,
 "d": 6.16,
 "k": "q",
-"img": "cards/ch7/v1/058.png"
+"img": "cards/ch7/v1/058.png?v=6"
 },
 {
 "i": 59,
 "t": 1492.64,
 "d": 28.84,
 "k": "ans",
-"img": "cards/ch7/v1/059.png"
+"img": "cards/ch7/v1/059.png?v=6"
 }
 ]
 }

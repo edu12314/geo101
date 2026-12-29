@@ -1,7 +1,7 @@
 {
 "chapter": 10,
 "title": "الريح والصحراء",
-"audio": "audio/ch10.mp3?v=1",
+"audio": "ch10.mp3",
 "total": 524.32,
 "cards": [
 {
@@ -9,98 +9,98 @@
 "t": 0.0,
 "d": 5.56,
 "k": "title",
-"img": "cards/ch10/v1/000.png"
+"img": "cards/ch10/v1/000.png?v=6"
 },
 {
 "i": 1,
 "t": 5.96,
 "d": 65.68,
 "k": "grid",
-"img": "cards/ch10/v1/001.png"
+"img": "cards/ch10/v1/001.png?v=6"
 },
 {
 "i": 2,
 "t": 72.04,
 "d": 16.8,
 "k": "grid",
-"img": "cards/ch10/v1/002.png"
+"img": "cards/ch10/v1/002.png?v=6"
 },
 {
 "i": 3,
 "t": 89.24,
 "d": 43.08,
 "k": "grid",
-"img": "cards/ch10/v1/003.png"
+"img": "cards/ch10/v1/003.png?v=6"
 },
 {
 "i": 4,
 "t": 132.72,
 "d": 72.88,
 "k": "grid",
-"img": "cards/ch10/v1/004.png"
+"img": "cards/ch10/v1/004.png?v=6"
 },
 {
 "i": 5,
 "t": 206.0,
 "d": 16.0,
 "k": "grid",
-"img": "cards/ch10/v1/005.png"
+"img": "cards/ch10/v1/005.png?v=6"
 },
 {
 "i": 6,
 "t": 222.4,
 "d": 41.04,
 "k": "grid",
-"img": "cards/ch10/v1/006.png"
+"img": "cards/ch10/v1/006.png?v=6"
 },
 {
 "i": 7,
 "t": 263.84,
 "d": 14.44,
 "k": "mapfull",
-"img": "cards/ch10/v1/007.png"
+"img": "cards/ch10/v1/007.png?v=6"
 },
 {
 "i": 8,
 "t": 278.68,
 "d": 46.68,
 "k": "para",
-"img": "cards/ch10/v1/008.png"
+"img": "cards/ch10/v1/008.png?v=6"
 },
 {
 "i": 9,
 "t": 325.76,
 "d": 48.6,
 "k": "para",
-"img": "cards/ch10/v1/009.png"
+"img": "cards/ch10/v1/009.png?v=6"
 },
 {
 "i": 10,
 "t": 374.76,
 "d": 25.28,
 "k": "para",
-"img": "cards/ch10/v1/010.png"
+"img": "cards/ch10/v1/010.png?v=6"
 },
 {
 "i": 11,
 "t": 400.44,
 "d": 36.44,
 "k": "para",
-"img": "cards/ch10/v1/011.png"
+"img": "cards/ch10/v1/011.png?v=6"
 },
 {
 "i": 12,
 "t": 437.28,
 "d": 42.76,
 "k": "para",
-"img": "cards/ch10/v1/012.png"
+"img": "cards/ch10/v1/012.png?v=6"
 },
 {
 "i": 13,
 "t": 480.44,
 "d": 43.88,
 "k": "para",
-"img": "cards/ch10/v1/013.png"
+"img": "cards/ch10/v1/013.png?v=6"
 }
 ]
 }

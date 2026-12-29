@@ -1,7 +1,7 @@
 {
 "chapter": 9,
 "title": "عوامل التجوية والتربة وقطاعاتها",
-"audio": "audio/ch9.mp3?v=1",
+"audio": "ch9.mp3",
 "total": 600.92,
 "cards": [
 {
@@ -9,105 +9,105 @@
 "t": 0.0,
 "d": 8.36,
 "k": "title",
-"img": "cards/ch9/v1/000.png"
+"img": "cards/ch9/v1/000.png?v=6"
 },
 {
 "i": 1,
 "t": 8.76,
 "d": 70.2,
 "k": "grid",
-"img": "cards/ch9/v1/001.png"
+"img": "cards/ch9/v1/001.png?v=6"
 },
 {
 "i": 2,
 "t": 79.36,
 "d": 62.24,
 "k": "grid",
-"img": "cards/ch9/v1/002.png"
+"img": "cards/ch9/v1/002.png?v=6"
 },
 {
 "i": 3,
 "t": 142.0,
 "d": 44.36,
 "k": "grid",
-"img": "cards/ch9/v1/003.png"
+"img": "cards/ch9/v1/003.png?v=6"
 },
 {
 "i": 4,
 "t": 186.76,
 "d": 4.8,
 "k": "grid",
-"img": "cards/ch9/v1/004.png"
+"img": "cards/ch9/v1/004.png?v=6"
 },
 {
 "i": 5,
 "t": 191.96,
 "d": 69.48,
 "k": "grid",
-"img": "cards/ch9/v1/005.png"
+"img": "cards/ch9/v1/005.png?v=6"
 },
 {
 "i": 6,
 "t": 261.84,
 "d": 12.72,
 "k": "grid",
-"img": "cards/ch9/v1/006.png"
+"img": "cards/ch9/v1/006.png?v=6"
 },
 {
 "i": 7,
 "t": 274.96,
 "d": 38.24,
 "k": "grid",
-"img": "cards/ch9/v1/007.png"
+"img": "cards/ch9/v1/007.png?v=6"
 },
 {
 "i": 8,
 "t": 313.6,
 "d": 16.32,
 "k": "mapfull",
-"img": "cards/ch9/v1/008.png"
+"img": "cards/ch9/v1/008.png?v=6"
 },
 {
 "i": 9,
 "t": 330.32,
 "d": 47.84,
 "k": "para",
-"img": "cards/ch9/v1/009.png"
+"img": "cards/ch9/v1/009.png?v=6"
 },
 {
 "i": 10,
 "t": 378.56,
 "d": 50.88,
 "k": "para",
-"img": "cards/ch9/v1/010.png"
+"img": "cards/ch9/v1/010.png?v=6"
 },
 {
 "i": 11,
 "t": 429.84,
 "d": 53.76,
 "k": "para",
-"img": "cards/ch9/v1/011.png"
+"img": "cards/ch9/v1/011.png?v=6"
 },
 {
 "i": 12,
 "t": 484.0,
 "d": 36.12,
 "k": "para",
-"img": "cards/ch9/v1/012.png"
+"img": "cards/ch9/v1/012.png?v=6"
 },
 {
 "i": 13,
 "t": 520.52,
 "d": 35.12,
 "k": "para",
-"img": "cards/ch9/v1/013.png"
+"img": "cards/ch9/v1/013.png?v=6"
 },
 {
 "i": 14,
 "t": 556.04,
 "d": 44.88,
 "k": "para",
-"img": "cards/ch9/v1/014.png"
+"img": "cards/ch9/v1/014.png?v=6"
 }
 ]
 }

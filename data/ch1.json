@@ -1,7 +1,7 @@
 {
 "chapter": 1,
 "title": "مقدمة الجيولوجيا ونشأة الأرض",
-"audio": "audio/ch1.mp3?v=4",
+"audio": "ch1.mp3",
 "total": 1604.48,
 "cards": [
 {
@@ -9,378 +9,378 @@
 "t": 0.0,
 "d": 7.36,
 "k": "title",
-"img": "cards/ch1/v4/000.png"
+"img": "cards/ch1/v4/000.png?v=6"
 },
 {
 "i": 1,
 "t": 7.76,
 "d": 62.24,
 "k": "grid",
-"img": "cards/ch1/v4/001.png"
+"img": "cards/ch1/v4/001.png?v=6"
 },
 {
 "i": 2,
 "t": 70.4,
 "d": 40.28,
 "k": "grid",
-"img": "cards/ch1/v4/002.png"
+"img": "cards/ch1/v4/002.png?v=6"
 },
 {
 "i": 3,
 "t": 111.08,
 "d": 47.04,
 "k": "grid",
-"img": "cards/ch1/v4/003.png"
+"img": "cards/ch1/v4/003.png?v=6"
 },
 {
 "i": 4,
 "t": 158.52,
 "d": 24.12,
 "k": "grid",
-"img": "cards/ch1/v4/004.png"
+"img": "cards/ch1/v4/004.png?v=6"
 },
 {
 "i": 5,
 "t": 183.04,
 "d": 54.16,
 "k": "grid",
-"img": "cards/ch1/v4/005.png"
+"img": "cards/ch1/v4/005.png?v=6"
 },
 {
 "i": 6,
 "t": 237.6,
 "d": 52.12,
 "k": "grid",
-"img": "cards/ch1/v4/006.png"
+"img": "cards/ch1/v4/006.png?v=6"
 },
 {
 "i": 7,
 "t": 290.12,
 "d": 17.64,
 "k": "grid",
-"img": "cards/ch1/v4/007.png"
+"img": "cards/ch1/v4/007.png?v=6"
 },
 {
 "i": 8,
 "t": 308.16,
 "d": 42.96,
 "k": "grid",
-"img": "cards/ch1/v4/008.png"
+"img": "cards/ch1/v4/008.png?v=6"
 },
 {
 "i": 9,
 "t": 351.52,
 "d": 29.92,
 "k": "grid",
-"img": "cards/ch1/v4/009.png"
+"img": "cards/ch1/v4/009.png?v=6"
 },
 {
 "i": 10,
 "t": 381.84,
 "d": 64.4,
 "k": "grid",
-"img": "cards/ch1/v4/010.png"
+"img": "cards/ch1/v4/010.png?v=6"
 },
 {
 "i": 11,
 "t": 446.64,
 "d": 44.28,
 "k": "grid",
-"img": "cards/ch1/v4/011.png"
+"img": "cards/ch1/v4/011.png?v=6"
 },
 {
 "i": 12,
 "t": 491.32,
 "d": 13.24,
 "k": "grid",
-"img": "cards/ch1/v4/012.png"
+"img": "cards/ch1/v4/012.png?v=6"
 },
 {
 "i": 13,
 "t": 504.96,
 "d": 44.56,
 "k": "grid",
-"img": "cards/ch1/v4/013.png"
+"img": "cards/ch1/v4/013.png?v=6"
 },
 {
 "i": 14,
 "t": 549.92,
 "d": 14.28,
 "k": "grid",
-"img": "cards/ch1/v4/014.png"
+"img": "cards/ch1/v4/014.png?v=6"
 },
 {
 "i": 15,
 "t": 564.6,
 "d": 48.92,
 "k": "grid",
-"img": "cards/ch1/v4/015.png"
+"img": "cards/ch1/v4/015.png?v=6"
 },
 {
 "i": 16,
 "t": 613.92,
 "d": 12.8,
 "k": "grid",
-"img": "cards/ch1/v4/016.png"
+"img": "cards/ch1/v4/016.png?v=6"
 },
 {
 "i": 17,
 "t": 627.12,
 "d": 62.64,
 "k": "grid",
-"img": "cards/ch1/v4/017.png"
+"img": "cards/ch1/v4/017.png?v=6"
 },
 {
 "i": 18,
 "t": 690.16,
 "d": 25.44,
 "k": "grid",
-"img": "cards/ch1/v4/018.png"
+"img": "cards/ch1/v4/018.png?v=6"
 },
 {
 "i": 19,
 "t": 716.0,
 "d": 17.32,
 "k": "mapfull",
-"img": "cards/ch1/v4/019.png"
+"img": "cards/ch1/v4/019.png?v=6"
 },
 {
 "i": 20,
 "t": 733.72,
 "d": 48.76,
 "k": "para",
-"img": "cards/ch1/v4/020.png"
+"img": "cards/ch1/v4/020.png?v=6"
 },
 {
 "i": 21,
 "t": 782.88,
 "d": 52.4,
 "k": "para",
-"img": "cards/ch1/v4/021.png"
+"img": "cards/ch1/v4/021.png?v=6"
 },
 {
 "i": 22,
 "t": 835.68,
 "d": 51.32,
 "k": "para",
-"img": "cards/ch1/v4/022.png"
+"img": "cards/ch1/v4/022.png?v=6"
 },
 {
 "i": 23,
 "t": 887.4,
 "d": 27.88,
 "k": "para",
-"img": "cards/ch1/v4/023.png"
+"img": "cards/ch1/v4/023.png?v=6"
 },
 {
 "i": 24,
 "t": 915.68,
 "d": 48.76,
 "k": "para",
-"img": "cards/ch1/v4/024.png"
+"img": "cards/ch1/v4/024.png?v=6"
 },
 {
 "i": 25,
 "t": 964.84,
 "d": 42.28,
 "k": "para",
-"img": "cards/ch1/v4/025.png"
+"img": "cards/ch1/v4/025.png?v=6"
 },
 {
 "i": 26,
 "t": 1007.52,
 "d": 44.64,
 "k": "para",
-"img": "cards/ch1/v4/026.png"
+"img": "cards/ch1/v4/026.png?v=6"
 },
 {
 "i": 27,
 "t": 1052.56,
 "d": 40.44,
 "k": "para",
-"img": "cards/ch1/v4/027.png"
+"img": "cards/ch1/v4/027.png?v=6"
 },
 {
 "i": 28,
 "t": 1093.4,
 "d": 8.0,
 "k": "q",
-"img": "cards/ch1/v4/028.png"
+"img": "cards/ch1/v4/028.png?v=6"
 },
 {
 "i": 29,
 "t": 1101.8,
 "d": 28.96,
 "k": "ans",
-"img": "cards/ch1/v4/029.png"
+"img": "cards/ch1/v4/029.png?v=6"
 },
 {
 "i": 30,
 "t": 1131.16,
 "d": 6.96,
 "k": "q",
-"img": "cards/ch1/v4/030.png"
+"img": "cards/ch1/v4/030.png?v=6"
 },
 {
 "i": 31,
 "t": 1138.52,
 "d": 35.04,
 "k": "ans",
-"img": "cards/ch1/v4/031.png"
+"img": "cards/ch1/v4/031.png?v=6"
 },
 {
 "i": 32,
 "t": 1173.96,
 "d": 6.88,
 "k": "q",
-"img": "cards/ch1/v4/032.png"
+"img": "cards/ch1/v4/032.png?v=6"
 },
 {
 "i": 33,
 "t": 1181.24,
 "d": 26.72,
 "k": "ans",
-"img": "cards/ch1/v4/033.png"
+"img": "cards/ch1/v4/033.png?v=6"
 },
 {
 "i": 34,
 "t": 1208.36,
 "d": 8.36,
 "k": "q",
-"img": "cards/ch1/v4/034.png"
+"img": "cards/ch1/v4/034.png?v=6"
 },
 {
 "i": 35,
 "t": 1217.12,
 "d": 27.6,
 "k": "ans",
-"img": "cards/ch1/v4/035.png"
+"img": "cards/ch1/v4/035.png?v=6"
 },
 {
 "i": 36,
 "t": 1245.12,
 "d": 7.84,
 "k": "q",
-"img": "cards/ch1/v4/036.png"
+"img": "cards/ch1/v4/036.png?v=6"
 },
 {
 "i": 37,
 "t": 1253.36,
 "d": 32.12,
 "k": "ans",
-"img": "cards/ch1/v4/037.png"
+"img": "cards/ch1/v4/037.png?v=6"
 },
 {
 "i": 38,
 "t": 1285.88,
 "d": 8.44,
 "k": "q",
-"img": "cards/ch1/v4/038.png"
+"img": "cards/ch1/v4/038.png?v=6"
 },
 {
 "i": 39,
 "t": 1294.72,
 "d": 31.6,
 "k": "ans",
-"img": "cards/ch1/v4/039.png"
+"img": "cards/ch1/v4/039.png?v=6"
 },
 {
 "i": 40,
 "t": 1326.72,
 "d": 5.16,
 "k": "q",
-"img": "cards/ch1/v4/040.png"
+"img": "cards/ch1/v4/040.png?v=6"
 },
 {
 "i": 41,
 "t": 1332.28,
 "d": 28.88,
 "k": "ans",
-"img": "cards/ch1/v4/041.png"
+"img": "cards/ch1/v4/041.png?v=6"
 },
 {
 "i": 42,
 "t": 1361.56,
 "d": 5.88,
 "k": "q",
-"img": "cards/ch1/v4/042.png"
+"img": "cards/ch1/v4/042.png?v=6"
 },
 {
 "i": 43,
 "t": 1367.84,
 "d": 35.72,
 "k": "ans",
-"img": "cards/ch1/v4/043.png"
+"img": "cards/ch1/v4/043.png?v=6"
 },
 {
 "i": 44,
 "t": 1403.96,
 "d": 9.0,
 "k": "q",
-"img": "cards/ch1/v4/044.png"
+"img": "cards/ch1/v4/044.png?v=6"
 },
 {
 "i": 45,
 "t": 1413.36,
 "d": 28.12,
 "k": "ans",
-"img": "cards/ch1/v4/045.png"
+"img": "cards/ch1/v4/045.png?v=6"
 },
 {
 "i": 46,
 "t": 1441.88,
 "d": 6.36,
 "k": "q",
-"img": "cards/ch1/v4/046.png"
+"img": "cards/ch1/v4/046.png?v=6"
 },
 {
 "i": 47,
 "t": 1448.64,
 "d": 32.84,
 "k": "ans",
-"img": "cards/ch1/v4/047.png"
+"img": "cards/ch1/v4/047.png?v=6"
 },
 {
 "i": 48,
 "t": 1481.88,
 "d": 9.64,
 "k": "q",
-"img": "cards/ch1/v4/048.png"
+"img": "cards/ch1/v4/048.png?v=6"
 },
 {
 "i": 49,
 "t": 1491.92,
 "d": 28.72,
 "k": "ans",
-"img": "cards/ch1/v4/049.png"
+"img": "cards/ch1/v4/049.png?v=6"
 },
 {
 "i": 50,
 "t": 1521.04,
 "d": 8.28,
 "k": "q",
-"img": "cards/ch1/v4/050.png"
+"img": "cards/ch1/v4/050.png?v=6"
 },
 {
 "i": 51,
 "t": 1529.72,
 "d": 34.88,
 "k": "ans",
-"img": "cards/ch1/v4/051.png"
+"img": "cards/ch1/v4/051.png?v=6"
 },
 {
 "i": 52,
 "t": 1565.0,
 "d": 3.8,
 "k": "q",
-"img": "cards/ch1/v4/052.png"
+"img": "cards/ch1/v4/052.png?v=6"
 },
 {
 "i": 53,
 "t": 1569.2,
 "d": 35.28,
 "k": "ans",
-"img": "cards/ch1/v4/053.png"
+"img": "cards/ch1/v4/053.png?v=6"
 }
 ]
 }

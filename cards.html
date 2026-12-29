@@ -81,7 +81,7 @@ function seekAt(e){const r=bar.getBoundingClientRect();const x=((e.touches?e.tou
 bar.addEventListener('pointerdown',e=>{drag=true;seekAt(e);bar.setPointerCapture(e.pointerId);});
 bar.addEventListener('pointermove',e=>{if(drag)seekAt(e);});
 bar.addEventListener('pointerup',e=>{drag=false;});
-fetch('data/'+(CH==='all'?'all':'ch'+CH)+'.json?v=5').then(r=>r.json()).then(d=>{
+fetch('data/'+(CH==='all'?'all':'ch'+CH)+'.json?v=6').then(r=>r.json()).then(d=>{
   cards=d.cards||[];au.src=d.audio;
   const t=(CH==='all')?'شرح الجيولوجيا كامل':('محاضرة '+CH);
   document.getElementById('ttl').textContent=t;document.getElementById('cht').textContent=t;document.title=t;
