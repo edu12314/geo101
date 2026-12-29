@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c0e13">
+<title>Geology 101 — المادة كلها في مكان واحد</title>
+<meta name="description" content="ملخص الجيولوجيا العامة في ثمانية محاور، بنك أسئلة اختيار من متعدد بإجابات وشرح، معجم مصطلحات، وأسئلة متوقعة للفاينل.">
+<meta name="author" content="Mohamed Saad">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="جيولوجيا">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<meta property="og:title" content="Geology 101 — المادة كلها في مكان واحد">
+<meta property="og:description" content="ثمانية محاور، بنك أسئلة اختيار من متعدد بإجابات وشرح، معجم مصطلحات، وأسئلة متوقعة للفاينل.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://edu12314.github.io/geo101/icons/icon-512.png">
+<link rel="stylesheet" href="assets/style.css">
+<meta property="og:site_name" content="Geology 101 — Eto.Edu">
+<meta property="og:url" content="https://edu12314.github.io/geo101/">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Geology 101 — المادة كلها في مكان واحد">
+<meta name="twitter:description" content="ثمانية محاور، بنك أسئلة، معجم مصطلحات، وأسئلة متوقعة للفاينل.">
+<meta name="twitter:image" content="https://edu12314.github.io/geo101/icons/icon-512.png">
+</head>
+<body>
+
+<div class="scrim" id="scrim"></div>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="dr-head">
+    <div class="dr-mark">GEO</div>
+    <div>
+      <div class="dr-title">الجيولوجيا العامة</div>
+      <div class="dr-sub">Geo 101 · الفاينل</div>
+    </div>
+  </div>
+  <div class="dr-search"><input id="drQ" type="search" placeholder="دوّر في المادة..." autocomplete="off" enterkeyhint="search"></div>
+  <nav class="dr-nav" id="drNav"></nav>
+  <a class="dr-link" href="video.html" style="margin:8px 14px 0;display:block"><span>فيديوهات المنهج</span><span class="d">جديد</span></a>
+  <div class="dr-foot">
+    <button class="install js-install" hidden>
+      <span class="ic">&#8681;</span>
+      <span>حمّل التطبيق على شاشتك</span>
+    </button>
+  </div>
+</aside>
+
+<header class="bar">
+  <button class="ico" id="menuBtn" aria-label="القائمة">&#9776;</button>
+  <div class="ttl" id="barTitle"></div>
+  <button class="ico back hide" id="barBack" aria-label="رجوع">&#8594;</button>
+  <button class="ico" id="themeBtn" aria-label="الوضع">&#9681;</button>
+</header>
+
+<main class="wrap" id="app"></main>
+<footer class="foot">
+  <div class="foot-in">
+    <span class="foot-mark">GEO</span>
+    <span class="foot-t">Geology 101 &middot; Final</span>
+    <span class="foot-sep">&middot;</span>
+    <span class="foot-t">Made by <b>Eto.Edu</b> &mdash; Mohammed Saad</span>
+    <span class="foot-c">&copy; 2026 &middot; All rights reserved</span>
+  </div>
+</footer>
+
+<script src="data/units.js"></script>
+<script src="data/quiz.js"></script>
+<script src="data/glossary.js"></script>
+<script src="data/predicted.js"></script>
+<script src="data/sheet.js"></script>
+<script src="assets/quiz.js"></script>
+<script src="assets/app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  var hadController = !!navigator.serviceWorker.controller;
+  var reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', function(){
+    if (!hadController || reloading) return;
+    reloading = true;
+    location.reload();
+  });
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('sw.js').then(function(reg){
+      setInterval(function(){ reg.update().catch(function(){}); }, 600000);
+      document.addEventListener('visibilitychange', function(){
+        if (!document.hidden) reg.update().catch(function(){});
+      });
+    }).catch(function(){});
+  });
+}
+</script>
+</body>
+</html>
