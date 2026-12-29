@@ -86,10 +86,10 @@ bar.addEventListener('pointermove',e=>{if(drag)seekAt(e);});
 bar.addEventListener('pointerup',e=>{drag=false;});
 function loadCh(i,autoplay){
   ci=i;const n=CHS[i];
-  fetch('data/ch'+n+'.json?v=9').then(r=>r.json()).then(d=>{
+  fetch('data/ch'+n+'.json?v=10').then(r=>r.json()).then(d=>{
     cards=d.cards||[];au.src=d.audio;
     const t='محاضرة '+n;
-    document.getElementById('ttl').textContent=t;document.getElementById('cht').textContent=t;document.title=t;
+    document.getElementById('ttl').textContent=t;document.getElementById('cnt').textContent=t;document.title=t;
     cards.forEach(c=>{const im=new Image();im.src=c.img;});
     stage.innerHTML='';last=-1;tnow.textContent='0:00';fill.style.width='0%';thumb.style.left='0%';
     render();
@@ -106,7 +106,8 @@ function render(){
   let im=stage.querySelector('img');
   if(!im){im=document.createElement('img');stage.innerHTML='';stage.appendChild(im);}
   im.src=c.img;im.style.animation='none';void im.offsetWidth;im.style.animation='';
-  cnt.textContent='محاضرة '+CHS[ci]+' · '+(i+1)+' / '+cards.length;
+  cnt.textContent='محاضرة '+CHS[ci];
+  document.getElementById('cht').textContent=(i+1)+' / '+cards.length;
 }
 loadCh(ci,false);
 </script>
