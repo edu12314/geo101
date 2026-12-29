@@ -39,7 +39,7 @@ body{margin:0;background:#0c0e13;color:#e9ecea;font-family:system-ui,-apple-syst
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><a href="course.html">المادة</a><div class="ttl" id="ttl">شرح الجيولوجيا</div></div>
+  <div class="top"><a href="course.html">المادة</a><a href="?ch=all" style="margin-right:auto;margin-left:8px">الكورس كامل</a><div class="ttl" id="ttl">شرح الجيولوجيا</div></div>
   <div class="player paused" id="player">
     <div class="stage" id="stage"><div class="empty">جاري التحميل…</div></div>
     <div class="bigplay"><span>▶</span></div>
@@ -56,7 +56,7 @@ body{margin:0;background:#0c0e13;color:#e9ecea;font-family:system-ui,-apple-syst
 <audio id="au" preload="metadata"></audio>
 <script>
 const Q=new URLSearchParams(location.search);
-const CH=Q.get('ch')||'all';
+const CH=Q.get('ch')||'1';
 const au=document.getElementById('au'),stage=document.getElementById('stage'),player=document.getElementById('player'),
  pp=document.getElementById('pp'),tnow=document.getElementById('tnow'),tdur=document.getElementById('tdur'),
  fill=document.getElementById('fill'),thumb=document.getElementById('thumb'),bar=document.getElementById('bar'),
@@ -69,6 +69,7 @@ document.getElementById('fs').onclick=()=>{const p=player;if(document.fullscreen
 player.addEventListener('click',e=>{if(e.target.closest('.ctrls')||e.target.closest('#bar'))return;toggle();});
 pp.onclick=e=>{e.stopPropagation();toggle();};
 au.addEventListener('play',setPP);au.addEventListener('pause',setPP);
+au.addEventListener('error',()=>{stage.innerHTML='<div class="empty">الصوت مش راضي يحمل. جرب نت تاني أو حدّث الصفحة.</div>';});
 au.addEventListener('loadedmetadata',()=>{tdur.textContent=mmss(au.duration);});
 au.addEventListener('timeupdate',()=>{
   tnow.textContent=mmss(au.currentTime);
@@ -81,13 +82,13 @@ function seekAt(e){const r=bar.getBoundingClientRect();const x=((e.touches?e.tou
 bar.addEventListener('pointerdown',e=>{drag=true;seekAt(e);bar.setPointerCapture(e.pointerId);});
 bar.addEventListener('pointermove',e=>{if(drag)seekAt(e);});
 bar.addEventListener('pointerup',e=>{drag=false;});
-fetch('data/'+(CH==='all'?'all':'ch'+CH)+'.json?v=7').then(r=>r.json()).then(d=>{
+fetch('data/'+(CH==='all'?'all':'ch'+CH)+'.json?v=9').then(r=>r.json()).then(d=>{
   cards=d.cards||[];au.src=d.audio;
   const t=(CH==='all')?'شرح الجيولوجيا كامل':('محاضرة '+CH);
   document.getElementById('ttl').textContent=t;document.getElementById('cht').textContent=t;document.title=t;
   cards.forEach(c=>{const im=new Image();im.src=c.img;});
   stage.innerHTML='';last=-1;render();
-}).catch(()=>{stage.innerHTML='<div class="empty">مش لاقي الملف</div>';});
+}).catch(()=>{stage.innerHTML='<div class="empty">الملف مش راضي يفتح. جرب تحدّث الصفحة.</div>';});
 function render(){
   const t=au.currentTime||0;
   let i=cards.findIndex((c,j)=>t>=c.t&&(j===cards.length-1||t<cards[j+1].t));
@@ -100,6 +101,10 @@ function render(){
   const lec=c.lec?('محاضرة '+c.lec+' · '):'';
   cnt.textContent=lec+(i+1)+' / '+cards.length;
 }
+</script>
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});}
+if(window.caches&&caches.keys){caches.keys().then(ks=>ks.forEach(k=>{if(k.indexOf('geo101')===0)caches.delete(k);})).catch(()=>{});}
 </script>
 </body>
 </html>
